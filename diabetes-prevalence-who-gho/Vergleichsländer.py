@@ -1,6 +1,6 @@
 import pandas as pd
 
-df = pd.read_csv("diabetes-prevalence-who-gho.csv")
+df = pd.read_csv("../Diabetes_Rohdaten/diabetes.csv")
 
 wert_spalte = df.columns[3]
 

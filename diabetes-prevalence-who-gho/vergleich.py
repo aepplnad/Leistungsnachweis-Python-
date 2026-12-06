@@ -1,7 +1,7 @@
 import pandas as pd
 import matplotlib.pyplot as plt
 # Daten einlesen
-df = pd.read_csv("diabetes-prevalence-who-gho.csv")
+df = pd.read_csv("../Diabetes_Rohdaten/diabetes.csv")
 # Messspalte auswählen
 wert_spalte = df.columns[3]
 
