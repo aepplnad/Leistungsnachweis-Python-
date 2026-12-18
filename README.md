@@ -15,5 +15,6 @@ Leonie Ringger (ringgleo@students.zhaw.ch)
 Nadine Aeppli (aepplnad@students.zhaw.ch)
 
 
-Datenquelle: Ourworldindata, https://ourworldindata.org/grapher/diabetes-prevalence-who-gho?tab=line&time=1980..2014&country=USA~JPN~CHE~VNM~WSM
+### Datenquelle: 
+Ourworldindata, https://ourworldindata.org/grapher/diabetes-prevalence-who-gho?tab=line&time=1980..2014&country=USA~JPN~CHE~VNM~WSM
 Aufrufdatum: 26.11.2026
